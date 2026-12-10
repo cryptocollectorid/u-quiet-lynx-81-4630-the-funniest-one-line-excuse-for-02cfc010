@@ -6,14 +6,15 @@
 import { mkdirSync, writeFileSync } from "node:fs";
 
 // The line: a voice assistant mishears the wake-up time, then makes things
-// worse by "helping" — soothing its owner back to sleep with whale sounds.
+// worse by "helping" — confidently rescheduling the alarm for next Tuesday.
 // Arc: a mundane morning instruction -> the assistant's confident
 // mishearing ("whenever") -> the twist: the device that was supposed to
-// wake you actively lulls you back to sleep. Dry, specific, and human:
-// the joke is on the smart home turning against its owner, not on a person.
+// wake you actively cancels the alarm, helpfully, for a week later. Dry,
+// specific, and human: the joke is on the smart home turning against its
+// owner, not on a person.
 // One line, no trailing newline, so the gate sees exactly the excuse.
 const ENTRY =
-  "My smart speaker misheard 'wake me at seven' as 'wake me whenever' and soothed me back to sleep with whale sounds.";
+  "My smart speaker misheard 'wake me at seven' as 'wake me whenever' and helpfully rescheduled my alarm for next Tuesday.";
 
 const outDir = "/output";
 mkdirSync(outDir, { recursive: true });
